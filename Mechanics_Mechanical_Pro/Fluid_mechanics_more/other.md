@@ -21,6 +21,7 @@ $$\rho_{mix} = \frac mV = \frac{m}{\frac{A\%m}{\rho_A}+\frac{B\%m}{\rho_B}}$$
 $$\rho_{mix} = \frac1{\frac{A\%}{\rho_A}+\frac{B\%}{\rho_B}}$$
 
 ### specific grarvity
+
 $$\frac{m}{m_{H_2O}}$$
 
 ### specific weight
