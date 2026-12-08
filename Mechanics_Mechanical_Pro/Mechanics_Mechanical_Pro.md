@@ -39,6 +39,13 @@ These engineering notes extend the basic mechanics collection to three-dimension
 
 ## Hydromechanics
 
+1. [Pressure](Fluid_mechanics_more/pressure.md)
+1. [Continuity equation](Fluid_mechanics_more/Continuity_equation.md)
+1. [Buoyancy](Fluid_mechanics_more/buoyancy.md)
+1. [Velocity Field](Fluid_mechanics_more/Velocity_Field.md)
+1. [Viscosity and speed of sound](Fluid_mechanics_more/Viscosity_and_speed_of_sound.md)
+1. [Other](Fluid_mechanics_more/other.md)
+
 Under construction!!!
 
 ## Materials Mechanics
